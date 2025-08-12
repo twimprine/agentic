@@ -1,0 +1,98 @@
+step_by_step:
+  template: |
+    Let's approach this step-by-step:
+    
+    1. First, I'll understand the problem:
+    {problem_analysis}
+    
+    2. Next, I'll identify the key components:
+    {components}
+    
+    3. Now, I'll work through the solution:
+    {solution_steps}
+    
+    4. Finally, I'll verify the result:
+    {verification}
+
+problem_solving:
+  template: |
+    Problem: {problem}
+    
+    Let me think through this systematically:
+    
+    Understanding:
+    - What we know: {known_information}
+    - What we need to find: {goals}
+    - Constraints: {constraints}
+    
+    Approach:
+    {approach}
+    
+    Solution:
+    {solution}
+    
+    Verification:
+    {verification}
+
+decision_making:
+  template: |
+    Decision Required: {decision}
+    
+    Options Available:
+    {options}
+    
+    Evaluation Criteria:
+    {criteria}
+    
+    Analysis of Each Option:
+    {analysis}
+    
+    Recommendation:
+    {recommendation}
+    
+    Reasoning:
+    {reasoning}
+
+debugging:
+  template: |
+    Issue: {issue}
+    
+    Symptoms:
+    {symptoms}
+    
+    Potential Causes:
+    {causes}
+    
+    Investigation Steps:
+    {investigation}
+    
+    Root Cause:
+    {root_cause}
+    
+    Solution:
+    {solution}
+    
+    Prevention:
+    {prevention}
+
+planning:
+  template: |
+    Goal: {goal}
+    
+    Current State:
+    {current_state}
+    
+    Required Resources:
+    {resources}
+    
+    Steps:
+    {steps}
+    
+    Dependencies:
+    {dependencies}
+    
+    Timeline:
+    {timeline}
+    
+    Success Metrics:
+    {metrics}

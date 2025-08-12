@@ -1,0 +1,43 @@
+default:
+  temperature: 0.7
+  max_tokens: 2048
+  top_p: 1.0
+  frequency_penalty: 0.0
+  presence_penalty: 0.0
+  timeout: 30
+
+creative:
+  temperature: 0.9
+  max_tokens: 4096
+  top_p: 0.95
+  frequency_penalty: 0.3
+  presence_penalty: 0.3
+
+analytical:
+  temperature: 0.3
+  max_tokens: 2048
+  top_p: 1.0
+  frequency_penalty: 0.0
+  presence_penalty: 0.0
+
+code_generation:
+  temperature: 0.2
+  max_tokens: 8192
+  top_p: 1.0
+  frequency_penalty: 0.0
+  presence_penalty: 0.0
+  stop_sequences:
+    - "\n\n"
+    - "```"
+
+chat:
+  temperature: 0.7
+  max_tokens: 1024
+  top_p: 0.9
+  frequency_penalty: 0.1
+  presence_penalty: 0.1
+
+embedding:
+  model: "text-embedding-3-small"
+  dimensions: 1536
+  batch_size: 100
